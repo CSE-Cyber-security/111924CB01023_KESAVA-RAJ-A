@@ -1,0 +1,4 @@
+Clarify checkbox usage
+
+(cherry picked from commit bc2c4022532d1cc3b51455ed4a19e3ee435837cb)
+

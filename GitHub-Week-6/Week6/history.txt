@@ -1,0 +1,22 @@
+* 5efef55 (cleaned) Plan Tuesday rebase and graph exercises
+* 13b7c8f Set weekly review day
+| * d7682ba (messy) Finish Tuesday checklist
+| * bda3ecb WIP Tuesday exercise
+| * 6d13ab7 Set weekly review day
+| * bf387ac Add Tuesday section
+|/  
+| * e21274f (release) Clarify checkbox usage
+|/  
+| * bc2c402 (source) Clarify checkbox usage
+| * 1f271ec Draft weekend reading list
+|/  
+| * d1b070a (rebase-demo) Schedule branch review
+| * 6dffefa Add Monday section
+|/  
+| * dc06cfc (merge-demo) Merge Monday plan
+|/| 
+| * 1bcc132 (feature-original) Schedule branch review
+| * 16661fb Add Monday section
+* | a4cb9b4 (HEAD -> main, tag: baseline) Explain task completion
+|/  
+* 54ca6e3 Start a study planner

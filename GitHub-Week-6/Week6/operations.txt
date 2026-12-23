@@ -1,0 +1,31 @@
+a4cb9b4 checkout: moving from cleaned to main
+5efef55 rebase (finish): returning to refs/heads/cleaned
+5efef55 rebase (squash): Plan Tuesday rebase and graph exercises
+088207a rebase (squash): # This is a combination of 2 commits.
+bd8d31c rebase (pick): Add Tuesday section
+13b7c8f rebase (pick): Set weekly review day
+a4cb9b4 rebase (start): checkout main
+d7682ba checkout: moving from messy to cleaned
+d7682ba commit: Finish Tuesday checklist
+bda3ecb commit: WIP Tuesday exercise
+6d13ab7 commit: Set weekly review day
+bf387ac commit: Add Tuesday section
+a4cb9b4 checkout: moving from release to messy
+e21274f cherry-pick: Clarify checkbox usage
+a4cb9b4 checkout: moving from source to release
+bc2c402 commit: Clarify checkbox usage
+1f271ec commit: Draft weekend reading list
+a4cb9b4 checkout: moving from rebase-demo to source
+d1b070a rebase (finish): returning to refs/heads/rebase-demo
+d1b070a rebase (pick): Schedule branch review
+6dffefa rebase (pick): Add Monday section
+a4cb9b4 rebase (start): checkout main
+1bcc132 checkout: moving from merge-demo to rebase-demo
+dc06cfc merge feature-original: Merge made by the 'ort' strategy.
+a4cb9b4 checkout: moving from main to merge-demo
+a4cb9b4 commit: Explain task completion
+54ca6e3 checkout: moving from feature-original to main
+1bcc132 commit: Schedule branch review
+16661fb commit: Add Monday section
+54ca6e3 checkout: moving from main to feature-original
+54ca6e3 commit (initial): Start a study planner
